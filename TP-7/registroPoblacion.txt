@@ -1,0 +1,7 @@
+{
+	Edad: 1
+	Sexo: 1
+	E.Civil: 1
+	¿Trabaja?: 1
+	¿Estudia?: 1
+},

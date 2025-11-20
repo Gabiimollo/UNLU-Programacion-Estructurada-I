@@ -1,0 +1,586 @@
+Cajero Nro: 100	Saldo Total: 90100
+-----------------------
+Cajero Nro: 101	Saldo Total: 68900
+-----------------------
+Cajero Nro: 102	Saldo Total: -255500
+-----------------------
+Cajero Nro: 103	Saldo Total: 45600
+-----------------------
+Cajero Nro: 104	Saldo Total: -77200
+-----------------------
+Cajero Nro: 105	Saldo Total: -94600
+-----------------------
+Cajero Nro: 106	Saldo Total: 7100
+-----------------------
+Cajero Nro: 107	Saldo Total: 1400
+-----------------------
+Cajero Nro: 108	Saldo Total: -35300
+-----------------------
+Cajero Nro: 109	Saldo Total: -9500
+-----------------------
+Cajero Nro: 110	Saldo Total: 55800
+-----------------------
+Cajero Nro: 111	Saldo Total: -51500
+-----------------------
+Cajero Nro: 112	Saldo Total: 17400
+-----------------------
+Cajero Nro: 113	Saldo Total: 108600
+-----------------------
+Cajero Nro: 114	Saldo Total: 31300
+-----------------------
+Cajero Nro: 115	Saldo Total: -139800
+-----------------------
+Cajero Nro: 116	Saldo Total: 63300
+-----------------------
+Cajero Nro: 117	Saldo Total: -117600
+-----------------------
+Cajero Nro: 119	Saldo Total: -29100
+-----------------------
+Cajero Nro: 120	Saldo Total: 34800
+-----------------------
+Cajero Nro: 121	Saldo Total: -78400
+-----------------------
+Cajero Nro: 123	Saldo Total: -16500
+-----------------------
+Cajero Nro: 124	Saldo Total: 128500
+-----------------------
+Cajero Nro: 125	Saldo Total: 174100
+-----------------------
+Cajero Nro: 126	Saldo Total: -11600
+-----------------------
+Cajero Nro: 127	Saldo Total: 79600
+-----------------------
+Cajero Nro: 128	Saldo Total: 139800
+-----------------------
+Cajero Nro: 129	Saldo Total: 81300
+-----------------------
+Cajero Nro: 130	Saldo Total: -13800
+-----------------------
+Cajero Nro: 131	Saldo Total: 22100
+-----------------------
+Cajero Nro: 132	Saldo Total: 17000
+-----------------------
+Cajero Nro: 133	Saldo Total: 67300
+-----------------------
+Cajero Nro: 134	Saldo Total: -32700
+-----------------------
+Cajero Nro: 135	Saldo Total: 1600
+-----------------------
+Cajero Nro: 136	Saldo Total: 58500
+-----------------------
+Cajero Nro: 137	Saldo Total: 15900
+-----------------------
+Cajero Nro: 138	Saldo Total: 70900
+-----------------------
+Cajero Nro: 139	Saldo Total: -7800
+-----------------------
+Cajero Nro: 140	Saldo Total: 9500
+-----------------------
+Cajero Nro: 141	Saldo Total: 42800
+-----------------------
+Cajero Nro: 142	Saldo Total: 125000
+-----------------------
+Cajero Nro: 143	Saldo Total: -79100
+-----------------------
+Cajero Nro: 144	Saldo Total: -98100
+-----------------------
+Cajero Nro: 145	Saldo Total: 40900
+-----------------------
+Cajero Nro: 146	Saldo Total: 65000
+-----------------------
+Cajero Nro: 147	Saldo Total: 2800
+-----------------------
+Cajero Nro: 148	Saldo Total: -63500
+-----------------------
+Cajero Nro: 149	Saldo Total: 36100
+-----------------------
+Cajero Nro: 150	Saldo Total: -51800
+-----------------------
+Cajero Nro: 151	Saldo Total: -85200
+-----------------------
+Cajero Nro: 152	Saldo Total: 31900
+-----------------------
+Cajero Nro: 153	Saldo Total: -38700
+-----------------------
+Cajero Nro: 154	Saldo Total: -26100
+-----------------------
+Cajero Nro: 155	Saldo Total: -58000
+-----------------------
+Cajero Nro: 156	Saldo Total: 18100
+-----------------------
+Cajero Nro: 157	Saldo Total: 56900
+-----------------------
+Cajero Nro: 158	Saldo Total: 92700
+-----------------------
+Cajero Nro: 159	Saldo Total: 25400
+-----------------------
+Cajero Nro: 160	Saldo Total: 7000
+-----------------------
+Cajero Nro: 161	Saldo Total: 10100
+-----------------------
+Cajero Nro: 162	Saldo Total: 8300
+-----------------------
+Cajero Nro: 163	Saldo Total: 10500
+-----------------------
+Cajero Nro: 164	Saldo Total: -59400
+-----------------------
+Cajero Nro: 165	Saldo Total: -107300
+-----------------------
+Cajero Nro: 166	Saldo Total: -108500
+-----------------------
+Cajero Nro: 167	Saldo Total: 40000
+-----------------------
+Cajero Nro: 168	Saldo Total: -88800
+-----------------------
+Cajero Nro: 169	Saldo Total: 103200
+-----------------------
+Cajero Nro: 170	Saldo Total: -38600
+-----------------------
+Cajero Nro: 171	Saldo Total: -192300
+-----------------------
+Cajero Nro: 172	Saldo Total: -4800
+-----------------------
+Cajero Nro: 173	Saldo Total: -54500
+-----------------------
+Cajero Nro: 174	Saldo Total: -31100
+-----------------------
+Cajero Nro: 175	Saldo Total: 35200
+-----------------------
+Cajero Nro: 176	Saldo Total: -6100
+-----------------------
+Cajero Nro: 177	Saldo Total: 27800
+-----------------------
+Cajero Nro: 178	Saldo Total: -10800
+-----------------------
+Cajero Nro: 179	Saldo Total: 90900
+-----------------------
+Cajero Nro: 180	Saldo Total: 2400
+-----------------------
+Cajero Nro: 181	Saldo Total: -2200
+-----------------------
+Cajero Nro: 183	Saldo Total: -95900
+-----------------------
+Cajero Nro: 184	Saldo Total: -54300
+-----------------------
+Cajero Nro: 185	Saldo Total: -92900
+-----------------------
+Cajero Nro: 186	Saldo Total: 33300
+-----------------------
+Cajero Nro: 187	Saldo Total: -18600
+-----------------------
+Cajero Nro: 188	Saldo Total: 400
+-----------------------
+Cajero Nro: 189	Saldo Total: 13700
+-----------------------
+Cajero Nro: 190	Saldo Total: -53100
+-----------------------
+Cajero Nro: 191	Saldo Total: -43900
+-----------------------
+Cajero Nro: 192	Saldo Total: -122200
+-----------------------
+Cajero Nro: 193	Saldo Total: -86500
+-----------------------
+Cajero Nro: 194	Saldo Total: -14000
+-----------------------
+Cajero Nro: 195	Saldo Total: 8100
+-----------------------
+Cajero Nro: 196	Saldo Total: 217300
+-----------------------
+Cajero Nro: 197	Saldo Total: 8100
+-----------------------
+Cajero Nro: 198	Saldo Total: 200
+-----------------------
+Cajero Nro: 199	Saldo Total: 117300
+-----------------------
+Cajero Nro: 200	Saldo Total: 56100
+-----------------------
+Cajero Nro: 201	Saldo Total: 48700
+-----------------------
+Cajero Nro: 202	Saldo Total: 35500
+-----------------------
+Cajero Nro: 203	Saldo Total: 41300
+-----------------------
+Cajero Nro: 204	Saldo Total: 54000
+-----------------------
+Cajero Nro: 205	Saldo Total: 58200
+-----------------------
+Cajero Nro: 206	Saldo Total: -11900
+-----------------------
+Cajero Nro: 207	Saldo Total: 7000
+-----------------------
+Cajero Nro: 208	Saldo Total: -138800
+-----------------------
+Cajero Nro: 209	Saldo Total: -57100
+-----------------------
+Cajero Nro: 210	Saldo Total: -98700
+-----------------------
+Cajero Nro: 211	Saldo Total: -209100
+-----------------------
+Cajero Nro: 212	Saldo Total: 21600
+-----------------------
+Cajero Nro: 213	Saldo Total: 108900
+-----------------------
+Cajero Nro: 214	Saldo Total: 93600
+-----------------------
+Cajero Nro: 215	Saldo Total: -54400
+-----------------------
+Cajero Nro: 217	Saldo Total: 153000
+-----------------------
+Cajero Nro: 218	Saldo Total: 23500
+-----------------------
+Cajero Nro: 219	Saldo Total: -39900
+-----------------------
+Cajero Nro: 220	Saldo Total: -20200
+-----------------------
+Cajero Nro: 221	Saldo Total: 33400
+-----------------------
+Cajero Nro: 222	Saldo Total: -34700
+-----------------------
+Cajero Nro: 223	Saldo Total: 19600
+-----------------------
+Cajero Nro: 224	Saldo Total: 72300
+-----------------------
+Cajero Nro: 225	Saldo Total: 10100
+-----------------------
+Cajero Nro: 226	Saldo Total: -2700
+-----------------------
+Cajero Nro: 227	Saldo Total: -123400
+-----------------------
+Cajero Nro: 228	Saldo Total: 34800
+-----------------------
+Cajero Nro: 229	Saldo Total: -300500
+-----------------------
+Cajero Nro: 230	Saldo Total: -56600
+-----------------------
+Cajero Nro: 231	Saldo Total: -23400
+-----------------------
+Cajero Nro: 232	Saldo Total: 1500
+-----------------------
+Cajero Nro: 233	Saldo Total: 52000
+-----------------------
+Cajero Nro: 234	Saldo Total: -15100
+-----------------------
+Cajero Nro: 235	Saldo Total: 38700
+-----------------------
+Cajero Nro: 236	Saldo Total: -126700
+-----------------------
+Cajero Nro: 237	Saldo Total: -75700
+-----------------------
+Cajero Nro: 238	Saldo Total: 65800
+-----------------------
+Cajero Nro: 239	Saldo Total: 34900
+-----------------------
+Cajero Nro: 240	Saldo Total: 80800
+-----------------------
+Cajero Nro: 241	Saldo Total: 13500
+-----------------------
+Cajero Nro: 242	Saldo Total: -3600
+-----------------------
+Cajero Nro: 243	Saldo Total: 63500
+-----------------------
+Cajero Nro: 244	Saldo Total: -173000
+-----------------------
+Cajero Nro: 245	Saldo Total: -154500
+-----------------------
+Cajero Nro: 246	Saldo Total: 117200
+-----------------------
+Cajero Nro: 247	Saldo Total: 26500
+-----------------------
+Cajero Nro: 248	Saldo Total: 91700
+-----------------------
+Cajero Nro: 249	Saldo Total: -87100
+-----------------------
+Cajero Nro: 250	Saldo Total: -18600
+-----------------------
+Cajero Nro: 251	Saldo Total: -38100
+-----------------------
+Cajero Nro: 252	Saldo Total: 4600
+-----------------------
+Cajero Nro: 253	Saldo Total: -36200
+-----------------------
+Cajero Nro: 254	Saldo Total: -89500
+-----------------------
+Cajero Nro: 255	Saldo Total: -4200
+-----------------------
+Cajero Nro: 256	Saldo Total: 33700
+-----------------------
+Cajero Nro: 257	Saldo Total: -211600
+-----------------------
+Cajero Nro: 259	Saldo Total: -8900
+-----------------------
+Cajero Nro: 260	Saldo Total: -126700
+-----------------------
+Cajero Nro: 261	Saldo Total: 89200
+-----------------------
+Cajero Nro: 262	Saldo Total: -11500
+-----------------------
+Cajero Nro: 263	Saldo Total: 43900
+-----------------------
+Cajero Nro: 264	Saldo Total: 2700
+-----------------------
+Cajero Nro: 265	Saldo Total: -5500
+-----------------------
+Cajero Nro: 266	Saldo Total: 46200
+-----------------------
+Cajero Nro: 267	Saldo Total: -99000
+-----------------------
+Cajero Nro: 268	Saldo Total: 81000
+-----------------------
+Cajero Nro: 269	Saldo Total: -93000
+-----------------------
+Cajero Nro: 270	Saldo Total: -39700
+-----------------------
+Cajero Nro: 271	Saldo Total: 55600
+-----------------------
+Cajero Nro: 273	Saldo Total: 32600
+-----------------------
+Cajero Nro: 274	Saldo Total: -53500
+-----------------------
+Cajero Nro: 275	Saldo Total: 17100
+-----------------------
+Cajero Nro: 276	Saldo Total: -37300
+-----------------------
+Cajero Nro: 277	Saldo Total: -135500
+-----------------------
+Cajero Nro: 278	Saldo Total: 200
+-----------------------
+Cajero Nro: 279	Saldo Total: -76200
+-----------------------
+Cajero Nro: 281	Saldo Total: -89600
+-----------------------
+Cajero Nro: 282	Saldo Total: -176800
+-----------------------
+Cajero Nro: 283	Saldo Total: 54300
+-----------------------
+Cajero Nro: 284	Saldo Total: -35000
+-----------------------
+Cajero Nro: 285	Saldo Total: -112900
+-----------------------
+Cajero Nro: 286	Saldo Total: -91100
+-----------------------
+Cajero Nro: 287	Saldo Total: 44700
+-----------------------
+Cajero Nro: 288	Saldo Total: -26600
+-----------------------
+Cajero Nro: 289	Saldo Total: 28100
+-----------------------
+Cajero Nro: 290	Saldo Total: 34500
+-----------------------
+Cajero Nro: 291	Saldo Total: 51400
+-----------------------
+Cajero Nro: 292	Saldo Total: -15200
+-----------------------
+Cajero Nro: 293	Saldo Total: 64600
+-----------------------
+Cajero Nro: 294	Saldo Total: -45600
+-----------------------
+Cajero Nro: 295	Saldo Total: -25900
+-----------------------
+Cajero Nro: 296	Saldo Total: -27100
+-----------------------
+Cajero Nro: 297	Saldo Total: 5400
+-----------------------
+Cajero Nro: 298	Saldo Total: -23800
+-----------------------
+Cajero Nro: 299	Saldo Total: -83100
+-----------------------
+Cajero Nro: 300	Saldo Total: 91100
+-----------------------
+Cajero Nro: 301	Saldo Total: -171600
+-----------------------
+Cajero Nro: 302	Saldo Total: -124500
+-----------------------
+Cajero Nro: 303	Saldo Total: -6700
+-----------------------
+Cajero Nro: 304	Saldo Total: 14600
+-----------------------
+Cajero Nro: 305	Saldo Total: 54900
+-----------------------
+Cajero Nro: 306	Saldo Total: 51000
+-----------------------
+Cajero Nro: 307	Saldo Total: 27900
+-----------------------
+Cajero Nro: 308	Saldo Total: -74100
+-----------------------
+Cajero Nro: 309	Saldo Total: -102600
+-----------------------
+Cajero Nro: 310	Saldo Total: 7000
+-----------------------
+Cajero Nro: 311	Saldo Total: 20200
+-----------------------
+Cajero Nro: 312	Saldo Total: 98900
+-----------------------
+Cajero Nro: 313	Saldo Total: -40900
+-----------------------
+Cajero Nro: 314	Saldo Total: 5400
+-----------------------
+Cajero Nro: 315	Saldo Total: -60900
+-----------------------
+Cajero Nro: 316	Saldo Total: -54900
+-----------------------
+Cajero Nro: 317	Saldo Total: -131000
+-----------------------
+Cajero Nro: 318	Saldo Total: -10800
+-----------------------
+Cajero Nro: 319	Saldo Total: -41400
+-----------------------
+Cajero Nro: 320	Saldo Total: -133400
+-----------------------
+Cajero Nro: 321	Saldo Total: 27100
+-----------------------
+Cajero Nro: 322	Saldo Total: -23000
+-----------------------
+Cajero Nro: 323	Saldo Total: 68900
+-----------------------
+Cajero Nro: 324	Saldo Total: -19400
+-----------------------
+Cajero Nro: 325	Saldo Total: -226300
+-----------------------
+Cajero Nro: 326	Saldo Total: -6500
+-----------------------
+Cajero Nro: 327	Saldo Total: -31900
+-----------------------
+Cajero Nro: 328	Saldo Total: 17500
+-----------------------
+Cajero Nro: 329	Saldo Total: 30900
+-----------------------
+Cajero Nro: 330	Saldo Total: 51200
+-----------------------
+Cajero Nro: 331	Saldo Total: -52200
+-----------------------
+Cajero Nro: 332	Saldo Total: -18600
+-----------------------
+Cajero Nro: 333	Saldo Total: -24400
+-----------------------
+Cajero Nro: 334	Saldo Total: -90800
+-----------------------
+Cajero Nro: 335	Saldo Total: 69600
+-----------------------
+Cajero Nro: 336	Saldo Total: 71300
+-----------------------
+Cajero Nro: 337	Saldo Total: -59300
+-----------------------
+Cajero Nro: 338	Saldo Total: 45800
+-----------------------
+Cajero Nro: 339	Saldo Total: -25500
+-----------------------
+Cajero Nro: 340	Saldo Total: -21000
+-----------------------
+Cajero Nro: 341	Saldo Total: -5500
+-----------------------
+Cajero Nro: 342	Saldo Total: 3700
+-----------------------
+Cajero Nro: 343	Saldo Total: -57400
+-----------------------
+Cajero Nro: 344	Saldo Total: 25900
+-----------------------
+Cajero Nro: 345	Saldo Total: 64500
+-----------------------
+Cajero Nro: 346	Saldo Total: 79400
+-----------------------
+Cajero Nro: 347	Saldo Total: 88300
+-----------------------
+Cajero Nro: 348	Saldo Total: 28400
+-----------------------
+Cajero Nro: 349	Saldo Total: 85100
+-----------------------
+Cajero Nro: 350	Saldo Total: -17900
+-----------------------
+Cajero Nro: 351	Saldo Total: -3300
+-----------------------
+Cajero Nro: 352	Saldo Total: 114600
+-----------------------
+Cajero Nro: 353	Saldo Total: 155800
+-----------------------
+Cajero Nro: 354	Saldo Total: -34800
+-----------------------
+Cajero Nro: 355	Saldo Total: -24200
+-----------------------
+Cajero Nro: 356	Saldo Total: -17600
+-----------------------
+Cajero Nro: 357	Saldo Total: 70200
+-----------------------
+Cajero Nro: 358	Saldo Total: 5800
+-----------------------
+Cajero Nro: 359	Saldo Total: -67600
+-----------------------
+Cajero Nro: 360	Saldo Total: -18600
+-----------------------
+Cajero Nro: 361	Saldo Total: -29800
+-----------------------
+Cajero Nro: 362	Saldo Total: 49800
+-----------------------
+Cajero Nro: 363	Saldo Total: 65300
+-----------------------
+Cajero Nro: 364	Saldo Total: -100900
+-----------------------
+Cajero Nro: 365	Saldo Total: 26500
+-----------------------
+Cajero Nro: 366	Saldo Total: -50600
+-----------------------
+Cajero Nro: 367	Saldo Total: -2600
+-----------------------
+Cajero Nro: 368	Saldo Total: -82300
+-----------------------
+Cajero Nro: 369	Saldo Total: -73000
+-----------------------
+Cajero Nro: 370	Saldo Total: -71000
+-----------------------
+Cajero Nro: 371	Saldo Total: 8700
+-----------------------
+Cajero Nro: 372	Saldo Total: 58700
+-----------------------
+Cajero Nro: 373	Saldo Total: 57500
+-----------------------
+Cajero Nro: 374	Saldo Total: -29200
+-----------------------
+Cajero Nro: 375	Saldo Total: -21200
+-----------------------
+Cajero Nro: 376	Saldo Total: 61900
+-----------------------
+Cajero Nro: 377	Saldo Total: 115300
+-----------------------
+Cajero Nro: 378	Saldo Total: -105500
+-----------------------
+Cajero Nro: 379	Saldo Total: -22900
+-----------------------
+Cajero Nro: 380	Saldo Total: 48800
+-----------------------
+Cajero Nro: 381	Saldo Total: -42700
+-----------------------
+Cajero Nro: 382	Saldo Total: -119900
+-----------------------
+Cajero Nro: 383	Saldo Total: -104800
+-----------------------
+Cajero Nro: 384	Saldo Total: -29500
+-----------------------
+Cajero Nro: 385	Saldo Total: 3600
+-----------------------
+Cajero Nro: 386	Saldo Total: 79100
+-----------------------
+Cajero Nro: 387	Saldo Total: 94900
+-----------------------
+Cajero Nro: 388	Saldo Total: -60100
+-----------------------
+Cajero Nro: 389	Saldo Total: 174700
+-----------------------
+Cajero Nro: 390	Saldo Total: -3200
+-----------------------
+Cajero Nro: 391	Saldo Total: 116000
+-----------------------
+Cajero Nro: 393	Saldo Total: -15800
+-----------------------
+Cajero Nro: 394	Saldo Total: 8900
+-----------------------
+Cajero Nro: 395	Saldo Total: -143500
+-----------------------
+Cajero Nro: 396	Saldo Total: 25300
+-----------------------
+Cajero Nro: 397	Saldo Total: 72300
+-----------------------
+Cajero Nro: 398	Saldo Total: -7400
+-----------------------
+Cajero Nro: 399	Saldo Total: 20000
+-----------------------
+Cajero Nro: 400	Saldo Total: -51900
+-----------------------

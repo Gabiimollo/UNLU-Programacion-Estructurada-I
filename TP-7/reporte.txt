@@ -1,0 +1,7 @@
+• varones 1 
+• mujeres 0 
+ • menores de 18 años que trabajan 1 
+ • solteros 0 
+ • casados 1 
+ • encuestados que trabajan y estudian 0 
+ • mujeres que trabajan 1 
